@@ -1,0 +1,35 @@
+.progress-header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.progress-header h2 {
+  margin-top: 0;
+  color: #333;
+  text-align: center;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+  margin: 10px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2196F3;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #666;
+}
