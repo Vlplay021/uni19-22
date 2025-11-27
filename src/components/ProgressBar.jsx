@@ -6,7 +6,7 @@ function ProgressBar({
   showPercentage = true,
   animated = false
 }) {
-  const normalizedProgress = Math.min(100, Math.max(0, progress))
+  const normalizedProgress = Math.min(100, Math.max(0, progress));
 
   return (
     <div className="progress-bar-container">
@@ -40,7 +40,7 @@ function ProgressBar({
         />
       </div>
     </div>
-  )
+  );
 }
 
-export default ProgressBar
+export default ProgressBar;

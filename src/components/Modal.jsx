@@ -1,15 +1,15 @@
-import './Modal.css'
+import './Modal.css';
 
 function Modal({ isOpen, onClose, title, children }) {
   if (!isOpen) {
-    return null
+    return null;
   }
 
   const handleBackgroundClick = (event) => {
     if (event.target === event.currentTarget) {
-      onClose()
+      onClose();
     }
-  }
+  };
 
   return (
     <div className="modal-background" onClick={handleBackgroundClick}>
@@ -20,12 +20,13 @@ function Modal({ isOpen, onClose, title, children }) {
             ×
           </button>
         </div>
+
         <div className="modal-content">
           {children}
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default Modal
+export default Modal;
