@@ -12,7 +12,8 @@ function App() {
     updateStatus, 
     updateNotes, 
     markAllCompleted, 
-    resetAll, 
+    resetAll,
+    pickRandomTechnology,
     progress 
   } = useTechnologies();
 
@@ -72,6 +73,7 @@ function App() {
             onMarkAllCompleted={markAllCompleted}
             onResetAll={resetAll}
             technologies={technologies}
+            pickRandomTechnology={pickRandomTechnology}
           />
         </aside>
 

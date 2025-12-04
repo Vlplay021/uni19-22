@@ -275,3 +275,66 @@
     min-width: 150px;
   }
 }
+
+/* Добавляем в конец файла src/App.css */
+
+/* Стили для новой кнопки */
+.btn-primary {
+  background-color: #2196F3;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #9E9E9E;
+  color: white;
+}
+
+.btn-primary:hover, 
+.btn-secondary:hover {
+  opacity: 0.9;
+}
+
+/* Стили для модального окна случайной технологии */
+.random-tech-modal {
+  padding: 10px;
+}
+
+.random-tech-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.category-badge {
+  background-color: #E3F2FD;
+  color: #1976D2;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status-in-progress-text {
+  color: #4ecdc4;
+  font-weight: bold;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: flex-end;
+}
+
+/* Анимация для выделения случайно выбранной карточки */
+@keyframes highlight {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.technology-card.highlighted {
+  animation: highlight 0.5s ease-in-out 2;
+  border: 2px solid #2196F3;
+}
